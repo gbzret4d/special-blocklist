@@ -1,0 +1,3 @@
+# Einzelne IPs oder CIDR-Netze (IPv4 & IPv6 gemischt möglich)
+# 203.0.113.10
+# 198.51.100.0/24

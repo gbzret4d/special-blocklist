@@ -1,0 +1,4 @@
+# Abuse-Domains (eine pro Zeile, inkl. relevanter Subdomains)
+artisan.cash
+www.artisan.cash
+api.artisan.cash
