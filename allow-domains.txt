@@ -1,0 +1,2 @@
+# Worker-Broker-Domains (am Quad9-PUP-Block vorbei via 1.1.1.1 / 8.8.8.8)
+dataimpulse.net
